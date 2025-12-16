@@ -1,0 +1,20 @@
+.nav {
+    position: sticky;
+    top: 0;
+    background: rgba(2, 6, 23, 0.85);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+  }
+  
+  .nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+  }
+  
+  .nav-actions {
+    display: flex;
+    gap: 12px;
+  }
+  

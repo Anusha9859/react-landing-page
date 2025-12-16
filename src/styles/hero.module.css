@@ -1,0 +1,15 @@
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+  }
+  
+  .subtitle {
+    margin: 20px 0 40px;
+    max-width: 500px;
+  }
+  
+  .cta {
+    max-width: 220px;
+  }
+  

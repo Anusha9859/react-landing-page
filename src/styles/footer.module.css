@@ -1,0 +1,14 @@
+footer {
+    padding: 30px 10%;
+    background: #020617;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  footer svg {
+    font-size: 1.5rem;
+    margin-left: 15px;
+    cursor: pointer;
+  }
+  
